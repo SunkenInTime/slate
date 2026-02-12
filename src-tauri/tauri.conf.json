@@ -14,8 +14,11 @@
     "windows": [
       {
         "title": "slate",
-        "width": 800,
-        "height": 600
+        "width": 760,
+        "height": 520,
+        "alwaysOnTop": true,
+        "decorations": false,
+        "transparent": true
       }
     ],
     "security": {
